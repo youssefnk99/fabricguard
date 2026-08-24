@@ -44,3 +44,6 @@ desktop.ini
 
 # Windows crash dumps
 *.stackdump
+
+# Generated single-file source bundle (regenerate on demand)
+FabricGuard-full-source.md
