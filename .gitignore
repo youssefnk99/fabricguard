@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local runtime state (scan history database, generated exports)
+var/
+*.db
+*.sqlite
+*.sqlite3
+# Anchored to the repo root on purpose: a bare "exports/" would also match the
+# source package at src/fabricguard/exports/ and silently drop it from the repo.
+/exports/
+
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Windows crash dumps
+*.stackdump

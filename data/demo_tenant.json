@@ -1,0 +1,460 @@
+{
+  "organization": "Northstar Analytics",
+  "reference_date": "2026-06-15T00:00:00+00:00",
+  "environments": [
+    {
+      "id": "DEV",
+      "name": "Development",
+      "order": 0,
+      "description": "Individual and shared development workspace."
+    },
+    {
+      "id": "TEST",
+      "name": "Test",
+      "order": 1,
+      "description": "Pre-production validation stage."
+    },
+    {
+      "id": "PROD",
+      "name": "Production",
+      "order": 2,
+      "description": "Production stage consumed by business users."
+    }
+  ],
+  "workspaces": [
+    {
+      "id": "ws-fin-dev",
+      "environment_id": "DEV",
+      "display_name": "Northstar Finance & Ops - DEV"
+    },
+    {
+      "id": "ws-fin-test",
+      "environment_id": "TEST",
+      "display_name": "Northstar Finance & Ops - TEST"
+    },
+    {
+      "id": "ws-fin-prod",
+      "environment_id": "PROD",
+      "display_name": "Northstar Finance & Ops - PROD"
+    },
+    {
+      "id": "ws-sales-dev",
+      "environment_id": "DEV",
+      "display_name": "Northstar Sales & Marketing - DEV"
+    },
+    {
+      "id": "ws-sales-test",
+      "environment_id": "TEST",
+      "display_name": "Northstar Sales & Marketing - TEST"
+    },
+    {
+      "id": "ws-sales-prod",
+      "environment_id": "PROD",
+      "display_name": "Northstar Sales & Marketing - PROD"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "sem-regional-pnl-dev",
+      "logical_id": "lg-regional-pnl-model",
+      "display_name": "Regional P&L Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-dev",
+      "environment_id": "DEV",
+      "definition_hash": "pnl-model-hash-500",
+      "git_path": "/models/RegionalPnL.SemanticModel",
+      "git_commit": "c-pnl-dev-500",
+      "git_definition_hash": "pnl-model-hash-500",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-regional-pnl-dev",
+      "logical_id": "lg-regional-pnl-report",
+      "display_name": "Regional P&L Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-fin-dev",
+      "environment_id": "DEV",
+      "semantic_model_ref": "lg-regional-pnl-model",
+      "definition_hash": "pnl-report-hash-500",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "sem-regional-pnl-test",
+      "logical_id": "lg-regional-pnl-model",
+      "display_name": "Regional P&L Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-test",
+      "environment_id": "TEST",
+      "definition_hash": "pnl-model-hash-500",
+      "git_path": "/models/RegionalPnL.SemanticModel",
+      "git_commit": "c-pnl-test-500",
+      "git_definition_hash": "pnl-model-hash-500",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-06-05T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-regional-pnl-test",
+      "logical_id": "lg-regional-pnl-report",
+      "display_name": "Regional P&L Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-fin-test",
+      "environment_id": "TEST",
+      "semantic_model_ref": "lg-regional-pnl-model",
+      "definition_hash": "pnl-report-hash-500",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-06-05T09:00:00+00:00"
+    },
+    {
+      "id": "sem-regional-pnl-prod",
+      "logical_id": "lg-regional-pnl-model",
+      "display_name": "Regional P&L Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-prod",
+      "environment_id": "PROD",
+      "definition_hash": "pnl-model-hash-500",
+      "git_path": "/models/RegionalPnL.SemanticModel",
+      "git_commit": "c-pnl-prod-500",
+      "git_definition_hash": "pnl-model-hash-500",
+      "last_modified_at": "2026-06-09T16:00:00+00:00",
+      "last_deployed_at": "2026-06-10T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-regional-pnl-prod",
+      "logical_id": "lg-regional-pnl-report",
+      "display_name": "Regional P&L Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-fin-prod",
+      "environment_id": "PROD",
+      "semantic_model_ref": "lg-regional-pnl-model",
+      "definition_hash": "pnl-report-hash-500",
+      "last_modified_at": "2026-06-09T16:00:00+00:00",
+      "last_deployed_at": "2026-06-10T09:00:00+00:00"
+    },
+    {
+      "id": "sem-clv-dev",
+      "display_name": "Customer Lifetime Value Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-sales-dev",
+      "environment_id": "DEV",
+      "definition_hash": "clv-model-hash-600",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-clv-dev",
+      "display_name": "Customer Lifetime Value Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-sales-dev",
+      "environment_id": "DEV",
+      "semantic_model_ref": "sem-clv-dev",
+      "definition_hash": "clv-report-hash-600",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "sem-clv-test",
+      "display_name": "Customer Lifetime Value Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-sales-test",
+      "environment_id": "TEST",
+      "definition_hash": "clv-model-hash-600",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-06-05T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-clv-test",
+      "display_name": "Customer Lifetime Value Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-sales-test",
+      "environment_id": "TEST",
+      "semantic_model_ref": "sem-clv-test",
+      "definition_hash": "clv-report-hash-600",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-06-05T09:00:00+00:00"
+    },
+    {
+      "id": "sem-clv-prod",
+      "display_name": "Customer Lifetime Value Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-sales-prod",
+      "environment_id": "PROD",
+      "definition_hash": "clv-model-hash-600",
+      "last_modified_at": "2026-06-09T16:00:00+00:00",
+      "last_deployed_at": "2026-06-10T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-clv-prod",
+      "display_name": "Customer Lifetime Value Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-sales-prod",
+      "environment_id": "PROD",
+      "semantic_model_ref": "sem-clv-prod",
+      "definition_hash": "clv-report-hash-600",
+      "last_modified_at": "2026-06-09T16:00:00+00:00",
+      "last_deployed_at": "2026-06-10T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-sales-pipeline-dev",
+      "logical_id": "lg-regional-sales-pipeline",
+      "display_name": "Regional Sales Pipeline Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-sales-dev",
+      "environment_id": "DEV",
+      "definition_hash": "pipeline-hash-800",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-sales-pipeline-prod",
+      "logical_id": "lg-regional-sales-pipeline",
+      "display_name": "Regional Sales Pipeline Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-sales-prod",
+      "environment_id": "PROD",
+      "definition_hash": "pipeline-hash-800",
+      "last_modified_at": "2026-06-09T16:00:00+00:00",
+      "last_deployed_at": "2026-06-10T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-partner-commission-dev",
+      "logical_id": "lg-partner-commission-report",
+      "display_name": "Partner Commission Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-fin-dev",
+      "environment_id": "DEV",
+      "definition_hash": "commission-hash-900",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-partner-commission-test",
+      "logical_id": "lg-partner-commission-report",
+      "display_name": "Partner Commission Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-fin-test",
+      "environment_id": "TEST",
+      "definition_hash": "commission-hash-900",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-06-05T09:00:00+00:00"
+    },
+    {
+      "id": "sem-tax-provision-dev",
+      "logical_id": "lg-tax-provision-model",
+      "display_name": "Quarterly Tax Provision Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-dev",
+      "environment_id": "DEV",
+      "definition_hash": "tax-hash-aaa111",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "sem-tax-provision-test",
+      "logical_id": "lg-tax-provision-model",
+      "display_name": "Quarterly Tax Provision Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-test",
+      "environment_id": "TEST",
+      "definition_hash": "tax-hash-bbb222",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-06-05T09:00:00+00:00"
+    },
+    {
+      "id": "sem-tax-provision-prod",
+      "logical_id": "lg-tax-provision-model",
+      "display_name": "Quarterly Tax Provision Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-prod",
+      "environment_id": "PROD",
+      "definition_hash": "tax-hash-ccc333",
+      "last_modified_at": "2026-06-09T16:00:00+00:00",
+      "last_deployed_at": "2026-06-10T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-churn-dev-a",
+      "display_name": "Customer Churn Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-sales-dev",
+      "environment_id": "DEV",
+      "definition_hash": "churn-dev-a-111",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-churn-dev-b",
+      "display_name": "Customer Churn Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-sales-dev",
+      "environment_id": "DEV",
+      "definition_hash": "churn-dev-b-222",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-churn-test",
+      "display_name": "Customer Churn Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-sales-test",
+      "environment_id": "TEST",
+      "definition_hash": "churn-shared-999",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-06-05T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-churn-prod",
+      "display_name": "Customer Churn Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-sales-prod",
+      "environment_id": "PROD",
+      "definition_hash": "churn-shared-999",
+      "last_modified_at": "2026-06-09T16:00:00+00:00",
+      "last_deployed_at": "2026-06-10T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-executive-kpi-dev",
+      "logical_id": "lg-executive-kpi-report",
+      "display_name": "Executive KPI Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-fin-dev",
+      "environment_id": "DEV",
+      "semantic_model_ref": "lg-legacy-forecast-model",
+      "definition_hash": "exec-kpi-hash-300",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-executive-kpi-test",
+      "logical_id": "lg-executive-kpi-report",
+      "display_name": "Executive KPI Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-fin-test",
+      "environment_id": "TEST",
+      "semantic_model_ref": "lg-legacy-forecast-model",
+      "definition_hash": "exec-kpi-hash-300",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-06-05T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-executive-kpi-prod",
+      "logical_id": "lg-executive-kpi-report",
+      "display_name": "Executive KPI Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-fin-prod",
+      "environment_id": "PROD",
+      "semantic_model_ref": "lg-legacy-forecast-model",
+      "definition_hash": "exec-kpi-hash-300",
+      "last_modified_at": "2026-06-09T16:00:00+00:00",
+      "last_deployed_at": "2026-06-10T09:00:00+00:00"
+    },
+    {
+      "id": "sem-inventory-turnover-dev",
+      "logical_id": "lg-inventory-turnover-model",
+      "display_name": "Inventory Turnover Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-dev",
+      "environment_id": "DEV",
+      "definition_hash": "inv-turn-hash-100",
+      "git_path": "/models/InventoryTurnover.SemanticModel",
+      "git_commit": "c-inv-dev",
+      "git_definition_hash": "inv-turn-hash-100",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "sem-inventory-turnover-test",
+      "logical_id": "lg-inventory-turnover-model",
+      "display_name": "Inventory Turnover Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-test",
+      "environment_id": "TEST",
+      "definition_hash": "inv-turn-hash-100",
+      "git_path": "/models/InventoryTurnover.SemanticModel",
+      "git_commit": "c-inv-test",
+      "git_definition_hash": "inv-turn-hash-100",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-06-05T09:00:00+00:00"
+    },
+    {
+      "id": "sem-inventory-turnover-prod",
+      "logical_id": "lg-inventory-turnover-model",
+      "display_name": "Inventory Turnover Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-prod",
+      "environment_id": "PROD",
+      "definition_hash": "inv-turn-hash-100",
+      "git_path": "/models/InventoryTurnover.SemanticModel",
+      "git_commit": "c-inv-prod",
+      "git_definition_hash": "inv-turn-git-old050",
+      "last_modified_at": "2026-06-09T16:00:00+00:00",
+      "last_deployed_at": "2026-06-10T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-marketing-sandbox-dev",
+      "display_name": "Regional Marketing Sandbox Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-sales-dev",
+      "environment_id": "DEV",
+      "definition_hash": "sandbox-hash-400",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-05-15T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-supply-chain-risk-dev",
+      "logical_id": "lg-scr-original",
+      "display_name": "Supply Chain Risk Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-fin-dev",
+      "environment_id": "DEV",
+      "definition_hash": "scr-dev-hash-700",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-06-01T09:00:00+00:00"
+    },
+    {
+      "id": "rpt-supply-chain-risk-test",
+      "logical_id": "lg-scr-recreated-2026",
+      "display_name": "Supply Chain Risk Report",
+      "artifact_type": "report",
+      "workspace_id": "ws-fin-test",
+      "environment_id": "TEST",
+      "definition_hash": "scr-test-hash-701",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-06-05T09:00:00+00:00"
+    },
+    {
+      "id": "sem-budget-variance-dev",
+      "logical_id": "lg-budget-variance-model",
+      "display_name": "Budget Variance Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-dev",
+      "environment_id": "DEV",
+      "definition_hash": "bud-var-hash-700",
+      "last_modified_at": "2026-05-28T14:00:00+00:00",
+      "last_deployed_at": "2026-05-01T09:00:00+00:00"
+    },
+    {
+      "id": "sem-budget-variance-test",
+      "logical_id": "lg-budget-variance-model",
+      "display_name": "Budget Variance Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-test",
+      "environment_id": "TEST",
+      "definition_hash": "bud-var-hash-700",
+      "last_modified_at": "2026-06-04T10:00:00+00:00",
+      "last_deployed_at": "2026-05-10T09:00:00+00:00"
+    },
+    {
+      "id": "sem-budget-variance-prod",
+      "logical_id": "lg-budget-variance-model",
+      "display_name": "Budget Variance Model",
+      "artifact_type": "semantic_model",
+      "workspace_id": "ws-fin-prod",
+      "environment_id": "PROD",
+      "definition_hash": "bud-var-hash-700",
+      "last_modified_at": "2026-06-09T16:00:00+00:00",
+      "last_deployed_at": "2025-01-10T09:00:00+00:00"
+    }
+  ],
+  "source_mappings": []
+}

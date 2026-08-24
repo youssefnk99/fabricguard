@@ -1,0 +1,150 @@
+{
+  "environment_order": [
+    "DEV",
+    "TEST",
+    "PROD"
+  ],
+  "expected_artifact_count": 35,
+  "expected_blocking_finding_ids": [
+    "FND-1586f65298b7",
+    "FND-42231b4b3716",
+    "FND-551723cfa1f0"
+  ],
+  "expected_findings_by_rule": {
+    "FG-001": 2,
+    "FG-002": 1,
+    "FG-003": 1,
+    "FG-004": 1,
+    "FG-005": 1,
+    "FG-006": 1,
+    "FG-007": 1,
+    "FG-008": 1
+  },
+  "expected_score": 39,
+  "expected_status": "not_ready",
+  "findings": [
+    {
+      "artifact_ids": [
+        "rpt-partner-commission-dev",
+        "rpt-partner-commission-test"
+      ],
+      "environment_ids": [
+        "PROD"
+      ],
+      "id": "FND-1586f65298b7",
+      "penalty": 10,
+      "rule_id": "FG-001",
+      "severity": "critical"
+    },
+    {
+      "artifact_ids": [
+        "rpt-sales-pipeline-dev",
+        "rpt-sales-pipeline-prod"
+      ],
+      "environment_ids": [
+        "TEST"
+      ],
+      "id": "FND-551723cfa1f0",
+      "penalty": 10,
+      "rule_id": "FG-001",
+      "severity": "critical"
+    },
+    {
+      "artifact_ids": [
+        "rpt-executive-kpi-dev",
+        "rpt-executive-kpi-prod",
+        "rpt-executive-kpi-test"
+      ],
+      "environment_ids": [
+        "DEV",
+        "PROD",
+        "TEST"
+      ],
+      "id": "FND-42231b4b3716",
+      "penalty": 12,
+      "rule_id": "FG-002",
+      "severity": "critical"
+    },
+    {
+      "artifact_ids": [
+        "sem-tax-provision-prod",
+        "sem-tax-provision-test"
+      ],
+      "environment_ids": [
+        "PROD",
+        "TEST"
+      ],
+      "id": "FND-8798e1a524df",
+      "penalty": 8,
+      "rule_id": "FG-003",
+      "severity": "high"
+    },
+    {
+      "artifact_ids": [
+        "rpt-churn-dev-a",
+        "rpt-churn-dev-b",
+        "rpt-churn-prod",
+        "rpt-churn-test"
+      ],
+      "environment_ids": [
+        "DEV"
+      ],
+      "id": "FND-87cf0d38f4de",
+      "penalty": 5,
+      "rule_id": "FG-004",
+      "severity": "high"
+    },
+    {
+      "artifact_ids": [
+        "sem-inventory-turnover-prod"
+      ],
+      "environment_ids": [
+        "PROD"
+      ],
+      "id": "FND-005121fa100f",
+      "penalty": 5,
+      "rule_id": "FG-005",
+      "severity": "high"
+    },
+    {
+      "artifact_ids": [
+        "rpt-supply-chain-risk-dev",
+        "rpt-supply-chain-risk-test"
+      ],
+      "environment_ids": [
+        "DEV",
+        "TEST"
+      ],
+      "id": "FND-878573933525",
+      "penalty": 7,
+      "rule_id": "FG-006",
+      "severity": "high"
+    },
+    {
+      "artifact_ids": [
+        "rpt-marketing-sandbox-dev"
+      ],
+      "environment_ids": [
+        "DEV"
+      ],
+      "id": "FND-1cc53e147503",
+      "penalty": 3,
+      "rule_id": "FG-007",
+      "severity": "medium"
+    },
+    {
+      "artifact_ids": [
+        "sem-budget-variance-prod"
+      ],
+      "environment_ids": [
+        "PROD"
+      ],
+      "id": "FND-ac84f016b3d2",
+      "penalty": 1,
+      "rule_id": "FG-008",
+      "severity": "low"
+    }
+  ],
+  "organization": "Northstar Analytics",
+  "reference_date": "2026-06-15T00:00:00+00:00"
+}
